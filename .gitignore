@@ -1,0 +1,26 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# build output: regenerate with `python -m doculens.cli ingest`
+data/index/
+
+# local secrets
+.env
+
+# documents uploaded through the web app, and their index
+data/workspace/
+
+# real-document evaluation: PDFs are kept out of git until their owner agrees,
+# and the index is rebuilt with `python -m doculens.cli ingest --collection real`
+pdfs/
+data/real/
+
+# kept locally, not published: captured terminal output and project documents
+screenshots/
+docs/
+
+# tool caches
+.pytest_cache/

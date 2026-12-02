@@ -1,0 +1,273 @@
+{
+ "name": "DocuLens unseen-document set (1 research paper, 16 questions)",
+ "notes": [
+  "Document: Diwan et al., 'Textless Speech-to-Speech Translation With Limited Parallel Data' (17-page two-column paper), added after every design decision so far; nothing in the parser, router or guardrails was changed with it in view.",
+  "Questions drafted from page dumps and full-page renders by an agent that saw no results; written from the document as printed, not from what the parser extracted; every key checked against its gold page (figure keys on high-DPI renders).",
+  "Committed before the system was first run on this document."
+ ],
+ "items": [
+  {
+   "id": "s_1",
+   "question": "What pretrained text model is the unit encoder-decoder initialized from before unit-based denoising pretraining?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     3
+    ]
+   ],
+   "answer_keys": [
+    "mBART"
+   ],
+   "expect": "answer",
+   "reference_answer": "It is initialized from mBART-50 (a text encoder-decoder), with the input/output embedding layers reinitialized for the unit vocabulary.",
+   "note": "Section 2.2 'Pretrain' paragraph, p3 left column: 'We initialize with mBART-50'. Also p5 Sec 4.2 ('mbart-large-50')."
+  },
+  {
+   "id": "s_2",
+   "question": "How did the authors obtain parallel Marathi-English speech translation data, given that no domain-matched dataset existed?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     4
+    ]
+   ],
+   "answer_keys": [
+    "Google Translate"
+   ],
+   "expect": "answer",
+   "reference_answer": "They synthetically generated it by translating source-language utterances (transcripts) into the target language with the Google Translate API, creating Synth-Europarl-ST and Synth-Shrutilipi-ST.",
+   "note": "Section 3.1 'English-Marathi' paragraph, p4 right column."
+  },
+  {
+   "id": "s_3",
+   "question": "How many k-means clusters does the Marathi speech-to-unit encoder use?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     5
+    ]
+   ],
+   "answer_keys": [
+    "100"
+   ],
+   "expect": "answer",
+   "reference_answer": "The standalone Marathi k-means model uses 100 clusters (versus 200 for the shared English-German model).",
+   "note": "Section 4.1, p5 bottom-left: 'a standalone Marathi k-means model (with 100 clusters)'."
+  },
+  {
+   "id": "s_4",
+   "question": "During the backtranslation step, what sampling temperature is used when generating the forward translations?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     6
+    ]
+   ],
+   "answer_keys": [
+    "0.5"
+   ],
+   "expect": "answer",
+   "reference_answer": "Forward translations are sampled with nucleus sampling at top-p 0.9 and a temperature of 0.5.",
+   "note": "Section 4.2 'Backtranslate' paragraph, sentence starts at bottom of p5 and the values are at top of p6 left column."
+  },
+  {
+   "id": "s_5",
+   "question": "What batch size was used to train the unit-to-speech vocoder for Marathi?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     14
+    ]
+   ],
+   "answer_keys": [
+    "240"
+   ],
+   "expect": "answer",
+   "reference_answer": "The Marathi vocoder was trained with batch size 240 (128 for en-de), learning rate 2e-4, for 60k updates on 4 GPUs.",
+   "note": "Appendix E 'U2S Modeling and Evaluation', p14 bottom-left."
+  },
+  {
+   "id": "s_6",
+   "question": "After the backtranslation step, what ASR-BLEU does the authors' 20-hour English-German model achieve on the Europarl-ST en→de direction?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     7
+    ]
+   ],
+   "answer_keys": [
+    "8.3"
+   ],
+   "expect": "answer",
+   "reference_answer": "8.3 ASR-BLEU (row g, '+ Backtranslate (Ours)', 20h).",
+   "note": "Table 2, row g '+ Backtranslate (Ours)', column Europarl-ST en→de. 8.3 is unique on p7 (also appears on p8 and p13 in other tables)."
+  },
+  {
+   "id": "s_7",
+   "question": "What ASR-BLEU does the bilingual textless S2ST model of Duquenne et al., trained on roughly 2600 hours of mined data, score on Europarl-ST de→en?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     7
+    ]
+   ],
+   "answer_keys": [
+    "16.3"
+   ],
+   "expect": "answer",
+   "reference_answer": "16.3 ASR-BLEU.",
+   "note": "Table 2, row c 'Bilingual S2S (Duquenne et al., 2022a)', column Europarl-ST de→en."
+  },
+  {
+   "id": "s_8",
+   "question": "What ASR-BLEU does the fully-finetuned high-resource topline reach on the Synth-Shrutilipi-ST Marathi-to-English test set?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     8
+    ]
+   ],
+   "answer_keys": [
+    "17.8"
+   ],
+   "expect": "answer",
+   "reference_answer": "17.8 ASR-BLEU (Full FT topline trained on 176h of Synth-Shrutilipi-ST).",
+   "note": "Table 3 (top of p8 left column), row l 'Full FT (Ours)' 125|176h, column Shr-ST mr→en."
+  },
+  {
+   "id": "s_9",
+   "question": "How many hours of German speech are in the Europarl-mid subset used for unit LM pretraining?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     13
+    ]
+   ],
+   "answer_keys": [
+    "2918"
+   ],
+   "expect": "answer",
+   "reference_answer": "2918 hours of German (2463 hours of English).",
+   "note": "Appendix Table 4, U2U Pretraining section, row Europarl-mid, Duration '2463h, 2918h' for en, de."
+  },
+  {
+   "id": "s_10",
+   "question": "What resynthesis word error rate does the authors' speech-to-unit plus unit-to-speech pipeline get on German Voxpopuli?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     15
+    ]
+   ],
+   "answer_keys": [
+    "19.46"
+   ],
+   "expect": "answer",
+   "reference_answer": "19.46 WER (vs. 8.44 for ground-truth speech).",
+   "note": "Appendix Table 6 (top of p15), row 'Ours', column 'de VP'."
+  },
+  {
+   "id": "s_11",
+   "question": "In the overview figure comparing speech-to-speech translation systems, what kind of speech encoder do the textless high-resource systems (Lee et al. 2022, Duquenne et al. 2022) use?",
+   "gold_modality": "figure",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     2
+    ]
+   ],
+   "answer_keys": [
+    "spectrogram"
+   ],
+   "expect": "answer",
+   "reference_answer": "A Mel-spectrogram feature extractor (feeding a Spectro Encoder), unlike the HuBERT speech-to-unit encoder in the authors' system.",
+   "note": "Figure 1 (top of p2), 'Speech Encoder' column, 'Textless High-Resource S2ST' row: 'Mel-spectrogram Feature Extractor'. Not stated in the prose (the only other 'spectrogram' in the paper is Translatotron 2 on p15)."
+  },
+  {
+   "id": "s_12",
+   "question": "In the diagram of the three losses used to train the unit encoder-decoder, which loss is the one computed on parallel translation data rather than monolingual data?",
+   "gold_modality": "figure",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     3
+    ]
+   ],
+   "answer_keys": [
+    "Finetuning"
+   ],
+   "expect": "answer",
+   "reference_answer": "The Supervised Finetuning Loss uses parallel translation data; the Denoising Pretraining Loss and Round-trip Consistency Loss use monolingual data.",
+   "note": "Figure 2 (top of p3), middle panel header 'Supervised Finetuning Loss / Uses parallel translation data'. Also stated in the Figure 2 caption and Section 2.2 prose."
+  },
+  {
+   "id": "s_13",
+   "question": "In the plot comparing PNMI of HuBERT and Indic wav2vec2.0 on Marathi across layers, at which layer index does HuBERT's PNMI peak?",
+   "gold_modality": "figure",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     14
+    ]
+   ],
+   "answer_keys": [
+    "8"
+   ],
+   "expect": "answer",
+   "reference_answer": "HuBERT peaks at layer 8 (PNMI about 0.526), well above Indic wav2vec2.0, which falls from about 0.48 at layer 6 to about 0.37 at layer 12.",
+   "note": "Figure 4 (p14 middle-left), blue HuBERT line maximum at x=8. The plot values are not given in prose; the chosen 8th HuBERT layer for Marathi is stated in text on p5 (Sec 4.1)."
+  },
+  {
+   "id": "s_14",
+   "question": "For the English-German model trained in the Common Voice domain, how many hours of Common Voice data are used in its backtranslation step, and which ASR model is used to compute ASR-BLEU on its CVSS test set?",
+   "gold_modality": "multi",
+   "gold_pages": [
+    [
+     "textless_s2st_paper.pdf",
+     5
+    ],
+    [
+     "textless_s2st_paper.pdf",
+     6
+    ]
+   ],
+   "answer_keys": [
+    "382",
+    "Whisper"
+   ],
+   "expect": "answer",
+   "reference_answer": "It is backtranslated on 382 hours of Common Voice, and CVSS outputs are scored with a medium-sized Whisper ASR model.",
+   "note": "382: Table 1 (p5), row MdeCV, Backtranslate column 'CV (382h)'. Whisper: Section 5.1 prose, p6 left column."
+  },
+  {
+   "id": "s_15",
+   "question": "What mean opinion score (MOS) for naturalness do the translated speech outputs of these models receive?",
+   "gold_modality": "text",
+   "gold_pages": [],
+   "answer_keys": [],
+   "expect": "refuse",
+   "reference_answer": "Not reported; the paper evaluates only content via ASR-BLEU and explicitly leaves naturalness to future work.",
+   "note": "No 'MOS' / 'mean opinion' anywhere in the dump; p6 Sec 5.1 says non-content aspects like naturalness are left to future work."
+  },
+  {
+   "id": "s_16",
+   "question": "How many parameters does the authors' pretrained unit language model have?",
+   "gold_modality": "text",
+   "gold_pages": [],
+   "answer_keys": [],
+   "expect": "refuse",
+   "reference_answer": "The paper does not state a parameter count; it only says the LMs are initialized from mbart-large-50.",
+   "note": "No parameter count ('million', 'M parameters', '610') anywhere in the dump; 'parameters' appears only in the senses of gradient updates/hyperparameters."
+  }
+ ]
+}

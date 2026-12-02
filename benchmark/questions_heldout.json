@@ -1,0 +1,272 @@
+{
+ "name": "DocuLens real-PDF held-out set (same 4 PDFs, 16 questions)",
+ "notes": [
+  "Written after the additive-specialist change was designed and before it was run on anything; no fact, key or (where avoidable) page is shared with questions_real.json.",
+  "Drafted from page dumps by an agent that did not see any results; every key checked against its gold page (h_3 by viewing the image).",
+  "Same documents as questions_real.json, so this is held out from the design, not from the documents.",
+  "2026-12-01: questions on the mid-semester model-answer paper were removed at the document owner's request (the paper is confidential); the paper was also removed from the corpus."
+ ],
+ "items": [
+  {
+   "id": "h_1",
+   "question": "Which influential framework do the notes name for representing rhetorical relations such as cause, contrast and elaboration when planning a document?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "unit5_detailed_notes.pdf",
+     7
+    ]
+   ],
+   "answer_keys": [
+    "Rhetorical Structure Theory"
+   ],
+   "expect": "answer",
+   "reference_answer": "Rhetorical Structure Theory (RST) is named as an influential framework for representing such relations in document planning.",
+   "note": "Prose in '4.3 Document planning as constrained organization' on p7: 'Rhetorical Structure Theory (RST) is one influential framework for representing such relations.' Appears nowhere else in the dump."
+  },
+  {
+   "id": "h_2",
+   "question": "Which kind of image-text relationship is it when alt text stands in for essential visual information for screen-reader users?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "unit5_detailed_notes.pdf",
+     9
+    ]
+   ],
+   "answer_keys": [
+    "Substitutive"
+   ],
+   "expect": "answer",
+   "reference_answer": "That is a substitutive relationship: one modality replaces another when needed.",
+   "note": "Image/text relationship table on p9 (header: Relationship between image and text | Description | Example), row 'Substitutive'. Table only; the word does not occur in p9 prose."
+  },
+  {
+   "id": "h_3",
+   "question": "In the simplified architecture diagram of classical AutoTutor, which module feeds into the box listing the typical tutor moves (feedback, pump, prompt, hint...)?",
+   "gold_modality": "figure",
+   "gold_pages": [
+    [
+     "unit5_detailed_notes.pdf",
+     14
+    ]
+   ],
+   "answer_keys": [
+    "Topic selection"
+   ],
+   "expect": "answer",
+   "reference_answer": "The Topic selection module has an arrow down to the box 'Typical tutor moves: feedback -> pump -> prompt -> hint -> correction -> elaboration'.",
+   "note": "Figure 9 raster on p14 (unit5_detailed_notes_p14_f1.png): row Curriculum script -> Language extraction -> Speech-act classification -> Semantic matching / LSA -> Topic selection -> Dialogue-move generation -> Animated agent, with an arrow from Topic selection to the tutor-moves box. The arrow is image-only; 'topic selection' is named as a module in p13 prose but its link to the tutor-moves box is not stated in text."
+  },
+  {
+   "id": "h_4",
+   "question": "In the diagram of how ATLAS relates to the Andes physics tutor, which Andes component does the ATLAS dialogue module connect into?",
+   "gold_modality": "figure",
+   "gold_pages": [
+    [
+     "unit5_detailed_notes.pdf",
+     15
+    ]
+   ],
+   "answer_keys": [
+    "Help System"
+   ],
+   "expect": "answer",
+   "reference_answer": "The ATLAS dialogue module (knowledge-construction dialogue) feeds into the Andes Help System.",
+   "note": "Figure 10 raster on p15 (unit5_detailed_notes_p15_f1.png): Student Workbench -> Action Interpreter -> Assessor / Student Model -> Help System; 'Physics knowledge base + solution graph' points up into Assessor / Student Model; 'ATLAS dialogue module (Knowledge-construction dialogue)' points up into Help System. The ATLAS->Help System link is image-only; 'Help system' appears in the p15 Andes component table only as a component with no mention of ATLAS."
+  },
+  {
+   "id": "h_5",
+   "question": "In NLP-based clinical decision support, what example output is given for the clinical information-extraction layer, and what should every extracted fact used in a recommendation ideally be traceable to?",
+   "gold_modality": "multi",
+   "gold_pages": [
+    [
+     "unit5_detailed_notes.pdf",
+     20
+    ]
+   ],
+   "answer_keys": [
+    "metformin",
+    "source note"
+   ],
+   "expect": "answer",
+   "reference_answer": "Clinical IE outputs things like \"No chest pain\" and \"metformin 500 mg\", and each extracted fact should be traceable to its source note, date and author (or a structured lab result).",
+   "note": "p20: CDS-layer table (header: CDS layer | Typical NLP/AI task | Example output | Key validation question), row 'Clinical IE', Example output '\"No chest pain\"; \"metformin 500 mg\"'; plus prose above the table: 'Every extracted fact used in a recommendation should ideally be traceable to its source note, date and author or to a structured laboratory result.'"
+  },
+  {
+   "id": "h_6",
+   "question": "Which difficulty in sentiment analysis is illustrated by the sentence \"Apple beat Samsung on battery life\"?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "unit5_detailed_notes.pdf",
+     26
+    ]
+   ],
+   "answer_keys": [
+    "Entity resolution"
+   ],
+   "expect": "answer",
+   "reference_answer": "Entity resolution: the system must identify which entity is the target of the opinion.",
+   "note": "Difficulties table on p26 (header: Difficulty | Why it causes errors | Example), row 'Entity resolution | System must identify opinion target'. Table only; p26 prose discusses 'target ambiguity' with a different example."
+  },
+  {
+   "id": "h_13",
+   "question": "How many weights does the small sentiment classification layer put on top of BERT-base contain?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "bert_explained.pdf",
+     6
+    ]
+   ],
+   "answer_keys": [
+    "1,538"
+   ],
+   "expect": "answer",
+   "reference_answer": "It has 768 x 2 + 2 = 1,538 weights, compared with about 110 million in BERT.",
+   "note": "p6 prose under '1. Fine-tuning': 'The new layer is tiny: 768 × 2 + 2 = 1,538 weights'. Key written with a comma as on the page; same convention as u5_9's '5,000'."
+  },
+  {
+   "id": "h_14",
+   "question": "What does the special token that BERT always puts first in its input stand for, and what is its output vector used for?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "bert_explained.pdf",
+     4
+    ]
+   ],
+   "answer_keys": [
+    "Classification"
+   ],
+   "expect": "answer",
+   "reference_answer": "[CLS] is the \"Classification\" token; its output vector summarises the whole input, so classifiers read it.",
+   "note": "Token table on p4 (header: Token | Kind | Meaning and use | Sentence), row [CLS]: '\"Classification\" token, always the first token. Its output vector is meant to summarise the whole input, so classifiers read it.' p4 prose names [CLS] but does not expand it; p6/p8 describe the [CLS] vector but not the word 'Classification'."
+  },
+  {
+   "id": "h_15",
+   "question": "When BERT is used for a sentence-pair task such as entailment, what labels can come out for the pair?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "bert_explained.pdf",
+     8
+    ]
+   ],
+   "answer_keys": [
+    "contradiction"
+   ],
+   "expect": "answer",
+   "reference_answer": "One label for the pair: entailment, contradiction or neutral, read from the [CLS] vector of '[CLS] A [SEP] B [SEP]'.",
+   "note": "Task table on p8 (header: Task | Example input | What is fed to the small layer on top | What comes out), row 'Sentence-pair tasks (e.g. entailment)', What comes out: 'One label for the pair: entailment, contradiction or neutral'."
+  },
+  {
+   "id": "h_16",
+   "question": "Toward what kind of classes is Gini impurity said to be slightly biased during split selection?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "gini_entropy_decision_tree.pdf",
+     2
+    ]
+   ],
+   "answer_keys": [
+    "dominant"
+   ],
+   "expect": "answer",
+   "reference_answer": "Gini impurity is slightly biased toward dominant classes during split selection.",
+   "note": "Properties bullets at the top of p2: 'Slightly biased toward dominant classes during split selection.' 'dominant' also occurs in unit5 but in unrelated sentences."
+  },
+  {
+   "id": "h_17",
+   "question": "In the weekend dataset used to build the decision tree, which weekend ended with the decision to stay in, and what was the weather that weekend?",
+   "gold_modality": "table",
+   "gold_pages": [
+    [
+     "gini_entropy_decision_tree.pdf",
+     3
+    ]
+   ],
+   "answer_keys": [
+    "W5",
+    "Rainy"
+   ],
+   "expect": "answer",
+   "reference_answer": "W5 was the Stay In weekend; it was Rainy (Parents = No, Money = Rich).",
+   "note": "Dataset table on p3 (header: Weekend | Weather | Parents | Money | Decision), row 'W5 | Rainy | No | Rich | Stay In'. p4 prose says the Rainy subset has one 'Stay in' but does not name W5."
+  },
+  {
+   "id": "h_18",
+   "question": "In the leadership question bank, which trait is NOT a characteristic of an ethical leader?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "leadership_qa.pdf",
+     1
+    ]
+   ],
+   "answer_keys": [
+    "individuality"
+   ],
+   "expect": "answer",
+   "reference_answer": "Fostering a sense of individuality; ethical leaders foster community and collective well-being instead.",
+   "note": "Q3 on p1: 'Answer: b. S/he fosters a sense of individuality. Ethical leaders foster a sense of community and collective well-being, not individuality.'"
+  },
+  {
+   "id": "h_19",
+   "question": "In de Bono's Six Thinking Hats, which pair of hat colours stands for divergent versus convergent thinking?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "leadership_qa.pdf",
+     3
+    ]
+   ],
+   "answer_keys": [
+    "Green",
+    "Blue"
+   ],
+   "expect": "answer",
+   "reference_answer": "The Green-Blue pair (divergent vs convergent thinking); the other pairs are White-Red and Black-Yellow.",
+   "note": "Q16 explanation on p3: '...Green-Blue (Divergent vs. Convergent thinking).' Green and Blue hats are not described elsewhere in the doc (p2 and p5 mention Green as creativity only)."
+  },
+  {
+   "id": "h_20",
+   "question": "In de Bono's metaphor of thinking as juggling with too many balls, which option is the odd one out?",
+   "gold_modality": "text",
+   "gold_pages": [
+    [
+     "leadership_qa.pdf",
+     3
+    ]
+   ],
+   "answer_keys": [
+    "Calculation"
+   ],
+   "expect": "answer",
+   "reference_answer": "Calculation is the odd one out; the balls being juggled are information, emotions and reason.",
+   "note": "Q17 on p3: 'Answer: b. Calculation. De Bono's metaphor refers to ... Information, Emotions, and Reason.' 'Calculation' also appears in unit5 p33 heading 'Sentiment lexicon calculation' (unrelated)."
+  },
+  {
+   "id": "h_21",
+   "question": "How is the brevity penalty computed in the BLEU score used to evaluate generated text?",
+   "gold_modality": "text",
+   "gold_pages": [],
+   "answer_keys": [],
+   "expect": "refuse",
+   "reference_answer": "Not in the corpus: the notes discuss ROUGE and factuality checks for summary evaluation, but never BLEU or its brevity penalty.",
+   "note": "Checked all five dumps: no hits for 'BLEU'; 'brevity' occurs once (unit5 p5) as a generic quality term in a utility function. Risk: unit5 p22-23 discuss ROUGE, so a model may substitute ROUGE."
+  },
+  {
+   "id": "h_22",
+   "question": "What are the stages in Tuckman's model of team development?",
+   "gold_modality": "text",
+   "gold_pages": [],
+   "answer_keys": [],
+   "expect": "refuse",
+   "reference_answer": "Not in the corpus: the leadership Q&A covers team advantages, Six Thinking Hats, Adair's ACL and Maxwell, but not Tuckman's stages.",
+   "note": "Checked all five dumps: no hits for 'Tuckman', 'forming', 'norming' or 'performing stage'; 'storming' occurs only inside 'brainstorming' (leadership p5). Risk: leadership doc talks about teams, so a model may answer from general knowledge."
+  }
+ ]
+}

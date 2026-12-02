@@ -1,0 +1,42 @@
+# DocuLens — dependencies
+#
+# Python 3.10–3.12 (developed and measured on 3.11.6).
+#
+#   python3 -m venv .venv
+#   source .venv/bin/activate          # macOS / Linux
+#   pip install -r requirements.txt
+#
+# The versions below are the ones the prototype was built and benchmarked on.
+# Nothing here needs a GPU, an API key, or network access at run time.
+
+# --- core ---------------------------------------------------------------
+PyMuPDF>=1.24.0        # PDF parsing: text blocks, ruling lines, vector drawings, page rendering
+faiss-cpu>=1.8.0       # vector index (inner product over L2-normalised vectors)
+numpy>=1.26.0
+scikit-learn>=1.4.0    # TF-IDF + truncated SVD for the offline embedding backend
+scipy>=1.11.0          # sparse matrix ops behind the hybrid lexical score
+rich>=13.7.0           # terminal rendering and SVG capture of the output
+typer>=0.12.0          # CLI
+langgraph>=1.0.0       # the QA pipeline is a LangGraph state graph (pulls in langchain-core)
+sentence-transformers>=3.0.0  # default embeddings (all-MiniLM-L6-v2, ~90 MB, downloaded once)
+fastapi>=0.115.0       # backend: python -m doculens.api
+uvicorn>=0.30.0        # serves the backend
+python-multipart>=0.0.9  # PDF uploads to the backend
+streamlit>=1.50.0      # frontend: streamlit run frontend/app.py
+httpx>=0.27.0          # the frontend's API client (also used by the tests)
+pandas>=2.0.0          # tables in the frontend
+pytest>=8.0.0          # pytest -q
+
+# --- answer generation with a local model --------------------------------
+# Needs the Ollama app running (https://ollama.com/download) and the model:
+#   ollama pull gemma3:12b      (8 GB, reads text and images)
+ollama>=0.6.0
+
+# --- optional: Claude instead of a local model ---------------------------
+# anthropic>=1.0.0     # DOCULENS_LLM=anthropic
+
+# --- optional: serve the document tools to an external MCP client -------
+# mcp>=1.0.0           # python -m doculens.mcp_layer.server
+
+# The LSA embedding backend (DOCULENS_EMBEDDINGS=lsa) needs only scikit-learn
+# and runs with no model download at all.

@@ -1,0 +1,1712 @@
+{
+  "unified": {
+    "config": "unified",
+    "n": 16,
+    "answerable": 14,
+    "page_recall": 0.9285714285714286,
+    "modality_recall": 0.9285714285714286,
+    "route_accuracy": 0.0,
+    "route_coverage": 0.0,
+    "answer_accuracy": 0.7142857142857143,
+    "faithfulness": 1.0,
+    "citation_validity": 0.9642857142857143,
+    "refusal_accuracy": 1.0,
+    "mean_latency_ms": 5618.535505062027,
+    "mean_tool_calls": 1.0,
+    "items": [
+      {
+        "item_id": "h_1",
+        "question": "Which influential framework do the notes name for representing rhetorical relations such as cause, contrast and elaboration when planning a document?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            7
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            6
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            33
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            9
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Rhetorical Structure Theory"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 7649.566958018113,
+        "answer": "The notes name Rhetorical Structure Theory (RST) as an influential framework for representing rhetorical relations [unit5_detailed_notes.pdf p.7]. This framework is used to group propositions into coherent sections and specify relations such as cause, contrast, elaboration, evidence, condition and consequence [unit5_detailed_notes.pdf p.7]."
+      },
+      {
+        "item_id": "h_2",
+        "question": "Which kind of image-text relationship is it when alt text stands in for essential visual information for screen-reader users?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            9
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Substitutive"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4830.9014170081355,
+        "answer": "When alt text substitutes essential visual information for screen-reader users, the relationship between image and text is described as \"Substitutive\" [unit5_detailed_notes.pdf p.9]. The description for this relationship is that one modality replaces another when needed."
+      },
+      {
+        "item_id": "h_3",
+        "question": "In the simplified architecture diagram of classical AutoTutor, which module feeds into the box listing the typical tutor moves (feedback, pump, prompt, hint...)?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Topic selection"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5354.747292003594,
+        "answer": "The language-analysis modules identify relevant words and discourse acts, which then feed into the dialogue-move rules that choose the next instructional action, including tutor moves like pumps, prompts, hints, assertions, corrections and summaries [unit5_detailed_notes.pdf p.14]. Semantic matching also estimates how much of the expected content has been covered [unit5_detailed_notes.pdf p.14]."
+      },
+      {
+        "item_id": "h_4",
+        "question": "In the diagram of how ATLAS relates to the Andes physics tutor, which Andes component does the ATLAS dialogue module connect into?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            16
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Help System"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5750.245666014962,
+        "answer": "The ATLAS dialogue module connects into the Andes system to handle conversational conceptual remediation [unit5_detailed_notes.pdf p.15]. Andes handles structured problem-solving actions and model tracing [unit5_detailed_notes.pdf p.15]."
+      },
+      {
+        "item_id": "h_5",
+        "question": "In NLP-based clinical decision support, what example output is given for the clinical information-extraction layer, and what should every extracted fact used in a recommendation ideally be traceable to?",
+        "expect": "answer",
+        "gold_modality": "multi",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": false,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            19
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            18
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            19
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "source note"
+        ],
+        "keys_missing": [
+          "metformin"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 7237.091207993217,
+        "answer": "The extraction layer answers “What does the record say?” [unit5_detailed_notes.pdf p.20]. Every extracted fact used in a recommendation should ideally be traceable to its source note, date and author or to a structured laboratory result [unit5_detailed_notes.pdf p.20]."
+      },
+      {
+        "item_id": "h_6",
+        "question": "Which difficulty in sentiment analysis is illustrated by the sentence \"Apple beat Samsung on battery life\"?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            27
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Entity resolution"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5216.418291965965,
+        "answer": "The difficulty in sentiment analysis illustrated by the sentence \"Apple beat Samsung on battery life\" is entity resolution [unit5_detailed_notes.pdf p.26]. This difficulty arises because the system must identify the opinion target [unit5_detailed_notes.pdf p.26]."
+      },
+      {
+        "item_id": "h_13",
+        "question": "How many weights does the small sentiment classification layer put on top of BERT-base contain?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            4
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "1,538"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4308.417625026777,
+        "answer": "The small sentiment classification layer contains 1,538 weights [bert_explained.pdf p.6]. This is calculated as 768 × 2 + 2."
+      },
+      {
+        "item_id": "h_14",
+        "question": "What does the special token that BERT always puts first in its input stand for, and what is its output vector used for?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": false,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Classification"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 7589.086707972456,
+        "answer": "The special token BERT always puts first in its input is [CLS] [bert_explained.pdf p.6]. This vector is meant to summarize the whole input [bert_explained.pdf p.6]."
+      },
+      {
+        "item_id": "h_15",
+        "question": "When BERT is used for a sentence-pair task such as entailment, what labels can come out for the pair?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            10
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            5
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "contradiction"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5257.880207966082,
+        "answer": "When BERT is used for a sentence-pair task such as entailment, the labels that can come out for the pair are entailment, contradiction, or neutral [bert_explained.pdf p.8]."
+      },
+      {
+        "item_id": "h_16",
+        "question": "Toward what kind of classes is Gini impurity said to be slightly biased during split selection?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "dominant"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 3547.426750010345,
+        "answer": "Gini impurity is slightly biased toward dominant classes during split selection [gini_entropy_decision_tree.pdf p.2]."
+      },
+      {
+        "item_id": "h_17",
+        "question": "In the weekend dataset used to build the decision tree, which weekend ended with the decision to stay in, and what was the weather that weekend?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            4
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "W5",
+          "Rainy"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4548.388334049378,
+        "answer": "Weekend W5 ended with the decision to stay in [gini_entropy_decision_tree.pdf p.3]. The weather that weekend was rainy [gini_entropy_decision_tree.pdf p.3]."
+      },
+      {
+        "item_id": "h_18",
+        "question": "In the leadership question bank, which trait is NOT a characteristic of an ethical leader?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "individuality"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 0.5,
+        "guard_findings": [
+          "citation_wrong_document"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 6163.861790962983,
+        "answer": "According to the documents, fostering a sense of individuality is not a characteristic of an ethical leader [leadership_qa.pdf p.1, leadership_qa.pdf p.1]. Ethical leaders foster a sense of community and collective well-being [leadership_qa.pdf p.1]."
+      },
+      {
+        "item_id": "h_19",
+        "question": "In de Bono's Six Thinking Hats, which pair of hat colours stands for divergent versus convergent thinking?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            5
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Green",
+          "Blue"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5197.078541037627,
+        "answer": "According to [leadership_qa.pdf p.3], the pair of hat colors that represents divergent versus convergent thinking is Green-Blue [leadership_qa.pdf p.3]."
+      },
+      {
+        "item_id": "h_20",
+        "question": "In de Bono's metaphor of thinking as juggling with too many balls, which option is the odd one out?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Calculation"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5488.433207967319,
+        "answer": "According to [leadership_qa.pdf p.3], the odd one out is calculation. De Bono's metaphor refers to broad cognitive and psychological demands — Information, Emotions, and Reason — while calculation is a specific mechanical/mathematical operation [leadership_qa.pdf p.3]."
+      },
+      {
+        "item_id": "h_21",
+        "question": "How is the brevity penalty computed in the BLEU score used to evaluate generated text?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            33
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5313.517457980197,
+        "answer": "The documents do not contain enough evidence to answer this. The documents mention using the ASR-BLEU metric, but do not describe how the brevity penalty is computed."
+      },
+      {
+        "item_id": "h_22",
+        "question": "What are the stages in Tuckman's model of team development?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            2
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            11
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 6443.506625015289,
+        "answer": "The documents do not contain enough evidence to answer this. The provided text discusses Action-Centered Leadership, a tutoring cycle, the advantages of teams, and CIRCSIM-Tutor architecture, but does not mention Tuckman's model of team development."
+      }
+    ]
+  },
+  "agentic": {
+    "config": "agentic",
+    "n": 16,
+    "answerable": 14,
+    "page_recall": 0.9285714285714286,
+    "modality_recall": 0.9285714285714286,
+    "route_accuracy": 0.35714285714285715,
+    "route_coverage": 0.6428571428571429,
+    "answer_accuracy": 0.6428571428571429,
+    "faithfulness": 0.9642857142857143,
+    "citation_validity": 0.8571428571428571,
+    "refusal_accuracy": 0.5,
+    "mean_latency_ms": 9477.23923706144,
+    "mean_tool_calls": 2.5625,
+    "items": [
+      {
+        "item_id": "h_1",
+        "question": "Which influential framework do the notes name for representing rhetorical relations such as cause, contrast and elaboration when planning a document?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            6
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            7
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            7
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            6
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            33
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "Rhetorical Structure Theory"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 0.0,
+        "guard_findings": [
+          "fabricated_citation"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 12098.507124988828,
+        "answer": "The notes name Rhetorical Structure Theory (RST) as an influential framework for representing rhetorical relations [unit5_detailed_notes.pdf p.3]. RST represents relations such as cause, contrast, and elaboration [unit5_detailed_notes.pdf p.3]."
+      },
+      {
+        "item_id": "h_2",
+        "question": "Which kind of image-text relationship is it when alt text stands in for essential visual information for screen-reader users?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "vision_agent",
+        "page_hit": false,
+        "gold_modality_retrieved": false,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            25
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Substitutive"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 9512.423167005181,
+        "answer": "When alt text stands in for essential visual information for screen-reader users, it exemplifies a redundant presentation [unit5_detailed_notes.pdf p.3]. In a redundant presentation, text and image intentionally repeat the same key point for reinforcement [unit5_detailed_notes.pdf p.3]."
+      },
+      {
+        "item_id": "h_3",
+        "question": "In the simplified architecture diagram of classical AutoTutor, which module feeds into the box listing the typical tutor moves (feedback, pump, prompt, hint...)?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "Topic selection"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 9637.808250030503,
+        "answer": "The \"Language extraction\" module feeds into the box listing the typical tutor moves [unit5_detailed_notes.pdf p.14]. The \"Speech-act classification\" and \"Semantic matching / LSA\" modules also feed into this box [unit5_detailed_notes.pdf p.14]."
+      },
+      {
+        "item_id": "h_4",
+        "question": "In the diagram of how ATLAS relates to the Andes physics tutor, which Andes component does the ATLAS dialogue module connect into?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            16
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "Help System"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 9109.616915986408,
+        "answer": "The documents do not contain enough evidence to answer this. The figure shows that the ATLAS dialogue module connects into the \"Physics knowledge base + solution graph\" component, but it does not specify which Andes component it connects into [unit5_detailed_notes.pdf p.15]."
+      },
+      {
+        "item_id": "h_5",
+        "question": "In NLP-based clinical decision support, what example output is given for the clinical information-extraction layer, and what should every extracted fact used in a recommendation ideally be traceable to?",
+        "expect": "answer",
+        "gold_modality": "multi",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            19
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "source note"
+        ],
+        "keys_missing": [
+          "metformin"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 10622.597709007096,
+        "answer": "The figure on page 20 of unit5_detailed_notes.pdf does not provide an example output for the clinical information-extraction layer [unit5_detailed_notes.pdf p.20]. Every extracted fact used in a recommendation should ideally be traceable to its source note, date and author or to a structured laboratory result [unit5_detailed_notes.pdf p.20]."
+      },
+      {
+        "item_id": "h_6",
+        "question": "Which difficulty in sentiment analysis is illustrated by the sentence \"Apple beat Samsung on battery life\"?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            27
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "Entity resolution"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 4273.959375044797,
+        "answer": "The sentence \"Apple beat Samsung on battery life\" illustrates the difficulty of entity resolution [unit5_detailed_notes.pdf p.26]. Entity resolution requires the system to identify the opinion target [unit5_detailed_notes.pdf p.26]."
+      },
+      {
+        "item_id": "h_13",
+        "question": "How many weights does the small sentiment classification layer put on top of BERT-base contain?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "1,538"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 11848.457458021585,
+        "answer": "The small sentiment classification layer on top of BERT-base contains 1,538 weights [bert_explained.pdf p.6]. This is calculated as 768 × 2 + 2 = 1,538."
+      },
+      {
+        "item_id": "h_14",
+        "question": "What does the special token that BERT always puts first in its input stand for, and what is its output vector used for?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            4
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "Classification"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 7105.19558400847,
+        "answer": "The special token that BERT always puts first in its input is the \"[CLS]\" token, which stands for \"Classification\" [bert_explained.pdf p.4]. Its output vector is meant to summarise the whole input, so classifiers read it [bert_explained.pdf p.4]."
+      },
+      {
+        "item_id": "h_15",
+        "question": "When BERT is used for a sentence-pair task such as entailment, what labels can come out for the pair?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            10
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "contradiction"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 5621.437750000041,
+        "answer": "When BERT is used for a sentence-pair task such as entailment, one label for the pair can be entailment, contradiction, or neutral [bert_explained.pdf p.8]."
+      },
+      {
+        "item_id": "h_16",
+        "question": "Toward what kind of classes is Gini impurity said to be slightly biased during split selection?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            4
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "dominant"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 0.0,
+        "guard_findings": [
+          "citation_wrong_document"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 11278.572875016835,
+        "answer": "Gini Impurity is said to be sensitive to small fluctuations across class ratios [gini_entropy_decision_tree p.2]. It often yields balanced splits with meaningful boundaries [gini_entropy_decision_tree p.2]."
+      },
+      {
+        "item_id": "h_17",
+        "question": "In the weekend dataset used to build the decision tree, which weekend ended with the decision to stay in, and what was the weather that weekend?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            21
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            4
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "W5",
+          "Rainy"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search",
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 13724.191624962259,
+        "answer": "According to the table on page 3 of gini_entropy_decision_tree.pdf, weekend W5 ended with the decision to stay in, and the weather that weekend was rainy [gini_entropy_decision_tree.pdf p.3]."
+      },
+      {
+        "item_id": "h_18",
+        "question": "In the leadership question bank, which trait is NOT a characteristic of an ethical leader?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "individuality"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 12746.634207956959,
+        "answer": "According to the leadership question bank, fostering a sense of individuality is not a characteristic of an ethical leader [leadership_qa.pdf p.1]. Ethical leaders foster a sense of community and collective well-being [leadership_qa.pdf p.1]."
+      },
+      {
+        "item_id": "h_19",
+        "question": "In de Bono's Six Thinking Hats, which pair of hat colours stands for divergent versus convergent thinking?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Green",
+          "Blue"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 4602.594750002027,
+        "answer": "According to [leadership_qa.pdf p.3], the pair of hat colors that stands for divergent versus convergent thinking is Green-Blue."
+      },
+      {
+        "item_id": "h_20",
+        "question": "In de Bono's metaphor of thinking as juggling with too many balls, which option is the odd one out?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Calculation"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 5812.6787089859135,
+        "answer": "According to leadership_qa.pdf p.3, calculation is the odd one out. De Bono's metaphor refers to broad cognitive and psychological demands — Information, Emotions, and Reason. Calculation is a specific mechanical/mathematical operation, not a broad dimension of thinking that the Six Thinking Hats framework addresses."
+      },
+      {
+        "item_id": "h_21",
+        "question": "How is the brevity penalty computed in the BLEU score used to evaluate generated text?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            25
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 10756.687042012345,
+        "answer": "The documents do not contain enough evidence to answer this. The documents mention using ASR-BLEU as a metric, but do not describe how the brevity penalty is computed."
+      },
+      {
+        "item_id": "h_22",
+        "question": "What are the stages in Tuckman's model of team development?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            21
+          ],
+          [
+            "bert_explained.pdf",
+            7
+          ],
+          [
+            "leadership_qa.pdf",
+            2
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            11
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 0.25,
+        "guard_findings": [
+          "unverified_number",
+          "citation_wrong_document",
+          "citation_wrong_document",
+          "citation_wrong_document"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search",
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 12884.465249953791,
+        "answer": "The provided documents do not contain information about Tuckman's model of team development. The documents discuss Action-Centered Leadership [leadership_qa p.2], advantages of using teams [leadership_qa p.3], a tutoring process [unit5_detailed_notes p.11], and a sentiment analysis process using BERT [bert_explained.pdf p.7]."
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "metric": "page recall",
+      "unified": "93%",
+      "agentic": "93%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "gold modality retrieved",
+      "unified": "93%",
+      "agentic": "93%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "answer accuracy",
+      "unified": "71%",
+      "agentic": "64%",
+      "delta": "-7 pp",
+      "better": "unified"
+    },
+    {
+      "metric": "faithfulness",
+      "unified": "100%",
+      "agentic": "96%",
+      "delta": "-4 pp",
+      "better": "unified"
+    },
+    {
+      "metric": "citation validity",
+      "unified": "96%",
+      "agentic": "86%",
+      "delta": "-11 pp",
+      "better": "unified"
+    },
+    {
+      "metric": "refusal accuracy",
+      "unified": "100%",
+      "agentic": "50%",
+      "delta": "-50 pp",
+      "better": "unified"
+    },
+    {
+      "metric": "mean latency (ms)",
+      "unified": "5619",
+      "agentic": "9477",
+      "delta": "+3859",
+      "better": "unified"
+    },
+    {
+      "metric": "mean tool calls",
+      "unified": "1.0",
+      "agentic": "2.6",
+      "delta": "+1.6",
+      "better": "unified"
+    }
+  ],
+  "by_modality": [
+    {
+      "modality": "text",
+      "unified": "100% (6/6)",
+      "unified_recall": "100%",
+      "agentic": "83% (5/6)",
+      "agentic_recall": "100%"
+    },
+    {
+      "modality": "table",
+      "unified": "80% (4/5)",
+      "unified_recall": "80%",
+      "agentic": "80% (4/5)",
+      "agentic_recall": "80%"
+    },
+    {
+      "modality": "figure",
+      "unified": "0% (0/2)",
+      "unified_recall": "100%",
+      "agentic": "0% (0/2)",
+      "agentic_recall": "100%"
+    },
+    {
+      "modality": "multi",
+      "unified": "0% (0/1)",
+      "unified_recall": "100%",
+      "agentic": "0% (0/1)",
+      "agentic_recall": "100%"
+    }
+  ]
+}

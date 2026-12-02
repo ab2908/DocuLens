@@ -1,0 +1,1827 @@
+{
+  "unified": {
+    "config": "unified",
+    "n": 16,
+    "answerable": 14,
+    "page_recall": 0.9285714285714286,
+    "modality_recall": 0.8571428571428571,
+    "route_accuracy": 0.0,
+    "route_coverage": 0.0,
+    "answer_accuracy": 0.5714285714285714,
+    "faithfulness": 0.8571428571428571,
+    "citation_validity": 1.0,
+    "refusal_accuracy": 1.0,
+    "mean_latency_ms": 5345.559807316022,
+    "mean_tool_calls": 1.0,
+    "items": [
+      {
+        "item_id": "s_1",
+        "question": "What pretrained text model is the unit encoder-decoder initialized from before unit-based denoising pretraining?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "mBART"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 7541.16141697159,
+        "answer": "The unit encoder-decoder is initialized from mBART-50 [textless_s2st_paper.pdf p.2]. It is reinitialized with the input/output embedding layers for the unit vocabulary [textless_s2st_paper.pdf p.2]."
+      },
+      {
+        "item_id": "s_2",
+        "question": "How did the authors obtain parallel Marathi-English speech translation data, given that no domain-matched dataset existed?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            1
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Google Translate"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4312.37445899751,
+        "answer": "The authors synthetically generated parallel datasets by translating the source language utterance to the target language utterance using the Google Translate API [textless_s2st_paper.pdf p.4]. An author who speaks both Marathi and English manually checked a few utterances and found the translations to be of high quality [textless_s2st_paper.pdf p.4]."
+      },
+      {
+        "item_id": "s_3",
+        "question": "How many k-means clusters does the Marathi speech-to-unit encoder use?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            12
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "100"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5131.953499978408,
+        "answer": "The Marathi speech-to-unit encoder uses 100 k-means clusters [textless_s2st_paper.pdf p.5]. The documents state that a standalone Marathi k-means model with 100 clusters is used [textless_s2st_paper.pdf p.5]. Additionally, for Marathi, the number of clusters is fixed at 100 [textless_s2st_paper.pdf p.13]."
+      },
+      {
+        "item_id": "s_4",
+        "question": "During the backtranslation step, what sampling temperature is used when generating the forward translations?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": false,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            17
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "0.5"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 2757.9409169848077,
+        "answer": "The documents do not contain enough evidence to answer this. The documents describe the backtranslation process but do not specify a sampling temperature used when generating forward translations."
+      },
+      {
+        "item_id": "s_5",
+        "question": "What batch size was used to train the unit-to-speech vocoder for Marathi?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "240"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4383.816250017844,
+        "answer": "The unit-to-speech vocoder for Marathi was trained with a batch size of 240 [textless_s2st_paper.pdf p.14]. The learning rate was 2e-4, and the training lasted for 60k updates [textless_s2st_paper.pdf p.14]."
+      },
+      {
+        "item_id": "s_6",
+        "question": "After the backtranslation step, what ASR-BLEU does the authors' 20-hour English-German model achieve on the Europarl-ST en→de direction?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "8.3"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5077.675833017565,
+        "answer": "The documents do not contain enough evidence to answer this. The table [textless_s2st_paper.pdf p.16] shows ASR-BLEU scores for models before and after backtranslation, but does not specify the ASR-BLEU score for the authors' 20-hour English-German model after backtranslation on the Europarl-ST en→de direction."
+      },
+      {
+        "item_id": "s_7",
+        "question": "What ASR-BLEU does the bilingual textless S2ST model of Duquenne et al., trained on roughly 2600 hours of mined data, score on Europarl-ST de→en?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "16.3"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5939.299958001357,
+        "answer": "The bilingual textless S2ST model of Duquenne et al. [textless_s2st_paper.pdf p.7] scores 16.3 on Europarl-ST de→en. This model was trained on approximately 2600 hours of mined speech data [textless_s2st_paper.pdf p.6]."
+      },
+      {
+        "item_id": "s_8",
+        "question": "What ASR-BLEU does the fully-finetuned high-resource topline reach on the Synth-Shrutilipi-ST Marathi-to-English test set?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            12
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "17.8"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5440.269707993139,
+        "answer": "The fully-finetuned high-resource topline reaches an ASR-BLEU score of 17.8 on the Synth-Shrutilipi-ST test set [textless_s2st_paper.pdf p.8]. This model uses 125 hours of Synth-Europarl-ST data and 176 hours of Synth-Shrutilipi-ST data [textless_s2st_paper.pdf p.8]."
+      },
+      {
+        "item_id": "s_9",
+        "question": "How many hours of German speech are in the Europarl-mid subset used for unit LM pretraining?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "2918"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4269.772083032876,
+        "answer": "The documents do not contain enough evidence to answer this. The documents state that Europarl-mid was used for unit LM pretraining, but do not specify the amount of German speech within that subset."
+      },
+      {
+        "item_id": "s_10",
+        "question": "What resynthesis word error rate does the authors' speech-to-unit plus unit-to-speech pipeline get on German Voxpopuli?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "19.46"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4982.871958985925,
+        "answer": "The authors' S2U + U2S pipeline achieves a resynthesis WER of 19.46 on German Voxpopuli [textless_s2st_paper.pdf p.15]. This is computed between the resynthesized speech transcribed by an ASR model and the ground truth transcripts [textless_s2st_paper.pdf p.15]. Lower WER is better [textless_s2st_paper.pdf p.15]."
+      },
+      {
+        "item_id": "s_11",
+        "question": "In the overview figure comparing speech-to-speech translation systems, what kind of speech encoder do the textless high-resource systems (Lee et al. 2022, Duquenne et al. 2022) use?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            1
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            9
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "spectrogram"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5661.945917003322,
+        "answer": "According to Figure 1 [textless_s2st_paper.pdf p.2], the textless high-resource systems (Lee et al. 2022, Duquenne et al. 2022) use a Spectro Encoder."
+      },
+      {
+        "item_id": "s_12",
+        "question": "In the diagram of the three losses used to train the unit encoder-decoder, which loss is the one computed on parallel translation data rather than monolingual data?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": false,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Finetuning"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 7144.500082999002,
+        "answer": "The supervised finetuning loss uses parallel translation data [textless_s2st_paper.pdf p.3]. The first Pretrain step trains on large-scale monolingual speech data using a denoising pretraining loss [textless_s2st_paper.pdf p.3]. The third Backtranslate step trains using the round-trip consistency loss (on monolingual data) and supervised finetuning replay (on parallel data) [textless_s2st_paper.pdf p.3]."
+      },
+      {
+        "item_id": "s_13",
+        "question": "In the plot comparing PNMI of HuBERT and Indic wav2vec2.0 on Marathi across layers, at which layer index does HuBERT's PNMI peak?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "8"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4347.197958035395,
+        "answer": "The documents do not contain enough evidence to answer this. The evidence states that PNMI was computed for different layer indices for Marathi using HuBERT and Indic wav2vec2.0, but it does not specify at which layer index HuBERT's PNMI peaks."
+      },
+      {
+        "item_id": "s_14",
+        "question": "For the English-German model trained in the Common Voice domain, how many hours of Common Voice data are used in its backtranslation step, and which ASR model is used to compute ASR-BLEU on its CVSS test set?",
+        "expect": "answer",
+        "gold_modality": "multi",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": false,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Whisper"
+        ],
+        "keys_missing": [
+          "382"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 4803.030833019875,
+        "answer": "For the English-German model trained in the Common Voice domain, 180 hours of Common Voice data are used in its backtranslation step [textless_s2st_paper.pdf p.4]. A medium-sized Whisper ASR model is used to compute ASR-BLEU on its CVSS test set [textless_s2st_paper.pdf p.4]."
+      },
+      {
+        "item_id": "s_15",
+        "question": "What mean opinion score (MOS) for naturalness do the translated speech outputs of these models receive?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            9
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 5900.323917041533,
+        "answer": "The documents do not contain enough evidence to answer this. The evaluation focuses on the semantics of the speech translation (whether it preserves the input speech meaning) and explicitly states that naturalness will be addressed in future work [textless_s2st_paper.pdf p.6]."
+      },
+      {
+        "item_id": "s_16",
+        "question": "How many parameters does the authors' pretrained unit language model have?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            9
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.333,
+        "citation_validity": 0.0,
+        "guard_findings": [
+          "unsupported_claim",
+          "fabricated_citation"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 7834.822124976199,
+        "answer": "The documents do not contain enough evidence to answer this. The text mentions that the unit LMs were trained on a limited compute budget and cannot yet benefit from the scale of modern text-based LLMs [textless_s2st_paper.pdf p.3]. However, the number of parameters is not specified."
+      }
+    ]
+  },
+  "agentic": {
+    "config": "agentic",
+    "n": 16,
+    "answerable": 14,
+    "page_recall": 0.9285714285714286,
+    "modality_recall": 1.0,
+    "route_accuracy": 0.35714285714285715,
+    "route_coverage": 0.5,
+    "answer_accuracy": 0.6428571428571429,
+    "faithfulness": 0.9285714285714286,
+    "citation_validity": 0.8571428571428571,
+    "refusal_accuracy": 1.0,
+    "mean_latency_ms": 9225.957494873,
+    "mean_tool_calls": 2.1875,
+    "items": [
+      {
+        "item_id": "s_1",
+        "question": "What pretrained text model is the unit encoder-decoder initialized from before unit-based denoising pretraining?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            25
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "mBART"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 10558.24429198401,
+        "answer": "The unit encoder-decoder is initialized from mBART-50 [textless_s2st_paper.pdf p.3]. It is reinitialized with the input/output embedding layers for the unit vocabulary [textless_s2st_paper.pdf p.3]."
+      },
+      {
+        "item_id": "s_2",
+        "question": "How did the authors obtain parallel Marathi-English speech translation data, given that no domain-matched dataset existed?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            1
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Google Translate"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 6884.738417051267,
+        "answer": "The authors synthetically generated parallel datasets by translating the source language utterance to the target language utterance using the Google Translate API [textless_s2st_paper.pdf p.4]. An author who speaks both Marathi and English manually checked a few utterances and found the translations to be of high quality [textless_s2st_paper.pdf p.4]."
+      },
+      {
+        "item_id": "s_3",
+        "question": "How many k-means clusters does the Marathi speech-to-unit encoder use?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            12
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "100"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 5681.305334030185,
+        "answer": "The Marathi speech-to-unit encoder uses 100 k-means clusters [textless_s2st_paper.pdf p.3]. The documents state that the number of clusters was fixed at 100 when experimenting with different configurations for Marathi [textless_s2st_paper.pdf p.13]."
+      },
+      {
+        "item_id": "s_4",
+        "question": "During the backtranslation step, what sampling temperature is used when generating the forward translations?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": false,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            17
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "0.5"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 0.0,
+        "guard_findings": [
+          "citation_wrong_document",
+          "fabricated_citation"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 6664.667333010584,
+        "answer": "The documents do not contain enough evidence to answer this. The documents describe the datasets used for backtranslation [textless_s2st_paper.pdf p.13, textless_s2st_paper.pdf p.4] and the process of backtranslation [textless_s2st_paper.pdf p.3, textless_s2st_paper.pdf p.4, textless_s2st_paper.pdf p.5], but do not mention the sampling temperature used during the forward translation process."
+      },
+      {
+        "item_id": "s_5",
+        "question": "What batch size was used to train the unit-to-speech vocoder for Marathi?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "240"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 5932.721541961655,
+        "answer": "A batch size of 240 was used to train the unit-to-speech vocoder for Marathi [textless_s2st_paper.pdf p.14]. The vocoder was trained across 4 GPUs with a learning rate of 2e −4 and for 60k updates."
+      },
+      {
+        "item_id": "s_6",
+        "question": "After the backtranslation step, what ASR-BLEU does the authors' 20-hour English-German model achieve on the Europarl-ST en→de direction?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "8.3"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 7124.14762499975,
+        "answer": "The authors' 20-hour English-German model achieves an ASR-BLEU score of 10.0 on the Europarl-ST en→de direction after the backtranslation step [textless_s2st_paper.pdf p.7]."
+      },
+      {
+        "item_id": "s_7",
+        "question": "What ASR-BLEU does the bilingual textless S2ST model of Duquenne et al., trained on roughly 2600 hours of mined data, score on Europarl-ST de→en?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "16.3"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 13874.591499974485,
+        "answer": "The bilingual textless S2ST model of Duquenne et al. (2022a) scores 16.3 on Europarl-ST de→en [textless_s2st_paper.pdf p.7]. This model was trained on approximately 2600 hours of mined data [textless_s2st_paper.pdf p.6]."
+      },
+      {
+        "item_id": "s_8",
+        "question": "What ASR-BLEU does the fully-finetuned high-resource topline reach on the Synth-Shrutilipi-ST Marathi-to-English test set?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            12
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "17.8"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 6071.958207990974,
+        "answer": "The fully-finetuned high-resource topline reaches an ASR-BLEU of 17.8 on the Synth-Shrutilipi-ST Marathi-to-English test set [textless_s2st_paper.pdf p.8]."
+      },
+      {
+        "item_id": "s_9",
+        "question": "How many hours of German speech are in the Europarl-mid subset used for unit LM pretraining?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "2918"
+        ],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 11161.737124959473,
+        "answer": "The documents do not contain enough evidence to answer this. The evidence states that Europarl-mid is used for U2U pretraining and has a duration of 811h, but it does not specify how much of that is German speech."
+      },
+      {
+        "item_id": "s_10",
+        "question": "What resynthesis word error rate does the authors' speech-to-unit plus unit-to-speech pipeline get on German Voxpopuli?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            32
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "19.46"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 0.0,
+        "guard_findings": [
+          "unverified_number",
+          "unverified_number",
+          "unverified_number",
+          "citation_wrong_document"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 10764.335707994178,
+        "answer": "The authors' S2U + U2S pipeline achieves a resynthesis WER of 19.46 on German Voxpopuli [textless_s2st_paper p.15]. This is computed between resynthesized speech transcribed by an ASR model and ground truth transcripts [textless_s2st_paper p.15]. Lower WER is better [textless_s2st_paper p.15]."
+      },
+      {
+        "item_id": "s_11",
+        "question": "In the overview figure comparing speech-to-speech translation systems, what kind of speech encoder do the textless high-resource systems (Lee et al. 2022, Duquenne et al. 2022) use?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            1
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            9
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "spectrogram"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 11018.30425002845,
+        "answer": "The textless high-resource systems (Lee et al. 2022, Duquenne et al. 2022) use a Mel-spectrogram feature extractor as their speech encoder [textless_s2st_paper.pdf p.2]. The figure shows this component connected to an unsupervised ASR [textless_s2st_paper.pdf p.2]."
+      },
+      {
+        "item_id": "s_12",
+        "question": "In the diagram of the three losses used to train the unit encoder-decoder, which loss is the one computed on parallel translation data rather than monolingual data?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "Finetuning"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 13737.601208966225,
+        "answer": "The supervised finetuning loss uses parallel translation data [textless_s2st_paper.pdf p.3]. The first Pretrain step trains on large-scale monolingual speech data using a denoising pretraining loss [textless_s2st_paper.pdf p.3]. The third Backtranslate step trains using the round-trip consistency loss (on monolingual data) and supervised finetuning replay (on parallel data) [textless_s2st_paper.pdf p.3]."
+      },
+      {
+        "item_id": "s_13",
+        "question": "In the plot comparing PNMI of HuBERT and Indic wav2vec2.0 on Marathi across layers, at which layer index does HuBERT's PNMI peak?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            14
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "8"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 11820.950958994217,
+        "answer": "According to the figure on [textless_s2st_paper.pdf p.14], HuBERT's PNMI peaks at layer index 7, with a value of 0.52. The figure shows the PNMI values for HuBERT and Indic-wav2vec2.0 across layer indices 6 through 12."
+      },
+      {
+        "item_id": "s_14",
+        "question": "For the English-German model trained in the Common Voice domain, how many hours of Common Voice data are used in its backtranslation step, and which ASR model is used to compute ASR-BLEU on its CVSS test set?",
+        "expect": "answer",
+        "gold_modality": "multi",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            4
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Whisper"
+        ],
+        "keys_missing": [
+          "382"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 6435.757625033148,
+        "answer": "The backtranslation step uses 180h of CVSS data [textless_s2st_paper.pdf p.4]. A medium-sized Whisper ASR model is used to compute ASR-BLEU on the CVSS test set [textless_s2st_paper.pdf p.6]."
+      },
+      {
+        "item_id": "s_15",
+        "question": "What mean opinion score (MOS) for naturalness do the translated speech outputs of these models receive?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            25
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            32
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            9
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 10782.0098749944,
+        "answer": "The documents do not contain enough evidence to answer this. The evaluation focuses on preserving the input speech meaning (semantics) using the ASR-BLEU metric, and naturalness is explicitly stated to be left for future work [textless_s2st_paper.pdf p.6]."
+      },
+      {
+        "item_id": "s_16",
+        "question": "How many parameters does the authors' pretrained unit language model have?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            5
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            9
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": true,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.5,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 9102.248915995006,
+        "answer": "The documents do not contain enough evidence to answer this. The documents discuss the training data and evaluation metrics for the models, but do not mention the number of parameters in the pretrained unit language model."
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "metric": "page recall",
+      "unified": "93%",
+      "agentic": "93%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "gold modality retrieved",
+      "unified": "86%",
+      "agentic": "100%",
+      "delta": "+14 pp",
+      "better": "agentic"
+    },
+    {
+      "metric": "answer accuracy",
+      "unified": "57%",
+      "agentic": "64%",
+      "delta": "+7 pp",
+      "better": "agentic"
+    },
+    {
+      "metric": "faithfulness",
+      "unified": "86%",
+      "agentic": "93%",
+      "delta": "+7 pp",
+      "better": "agentic"
+    },
+    {
+      "metric": "citation validity",
+      "unified": "100%",
+      "agentic": "86%",
+      "delta": "-14 pp",
+      "better": "unified"
+    },
+    {
+      "metric": "refusal accuracy",
+      "unified": "100%",
+      "agentic": "100%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "mean latency (ms)",
+      "unified": "5346",
+      "agentic": "9226",
+      "delta": "+3880",
+      "better": "unified"
+    },
+    {
+      "metric": "mean tool calls",
+      "unified": "1.0",
+      "agentic": "2.2",
+      "delta": "+1.2",
+      "better": "unified"
+    }
+  ],
+  "by_modality": [
+    {
+      "modality": "text",
+      "unified": "80% (4/5)",
+      "unified_recall": "80%",
+      "agentic": "80% (4/5)",
+      "agentic_recall": "80%"
+    },
+    {
+      "modality": "table",
+      "unified": "60% (3/5)",
+      "unified_recall": "100%",
+      "agentic": "60% (3/5)",
+      "agentic_recall": "100%"
+    },
+    {
+      "modality": "figure",
+      "unified": "33% (1/3)",
+      "unified_recall": "100%",
+      "agentic": "67% (2/3)",
+      "agentic_recall": "100%"
+    },
+    {
+      "modality": "multi",
+      "unified": "0% (0/1)",
+      "unified_recall": "100%",
+      "agentic": "0% (0/1)",
+      "agentic_recall": "100%"
+    }
+  ]
+}

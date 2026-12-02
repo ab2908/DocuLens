@@ -1,0 +1,1717 @@
+{
+  "unified": {
+    "config": "unified",
+    "n": 16,
+    "answerable": 14,
+    "page_recall": 0.9285714285714286,
+    "modality_recall": 0.9285714285714286,
+    "route_accuracy": 0.0,
+    "route_coverage": 0.0,
+    "answer_accuracy": 0.14285714285714285,
+    "faithfulness": 0.9285714285714286,
+    "citation_validity": 1.0,
+    "refusal_accuracy": 0.0,
+    "mean_latency_ms": 28.679049377387855,
+    "mean_tool_calls": 1.0,
+    "items": [
+      {
+        "item_id": "h_1",
+        "question": "Which influential framework do the notes name for representing rhetorical relations such as cause, contrast and elaboration when planning a document?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            7
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            6
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            33
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            9
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Rhetorical Structure Theory"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 0.75,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 141.5612500277348,
+        "answer": "Rhetorical Structure Theory (RST) is one influential framework for representing such relations. [unit5_detailed_notes.pdf p.7] A useful plan groups propositions into coherent sections and specifies relations such as cause, contrast, elaboration, evidence, condition and consequence. Typical relations include elaboration, contrast, cause, evidence, condition, sequence and summary. [unit5_detailed_notes.pdf p.6]"
+      },
+      {
+        "item_id": "h_2",
+        "question": "Which kind of image-text relationship is it when alt text stands in for essential visual information for screen-reader users?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            9
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Substitutive"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 27.631291013676673,
+        "answer": "Accessibility requires equivalent textual descriptions for information conveyed visually, and interaction design must ensure that captions, references and reading order remain understandable on different devices. [unit5_detailed_notes.pdf p.3] Visual information should have textual alternatives; color should not be the only carrier of meaning; generated captions should identify what the learner or clinician is expected to notice; and interactive media should expose equivalent information to assistive technologies. [unit5_detailed_notes.pdf p.4] 2.2 Choosing among text, graphics, tables and animation Multimedia presentation generation extends NLG from the question “What sentence should I generate?” to “What communicative form will convey this information most effectively?” Text is strong for explanation, qualification, causality and argument."
+      },
+      {
+        "item_id": "h_3",
+        "question": "In the simplified architecture diagram of classical AutoTutor, which module feeds into the box listing the typical tutor moves (feedback, pump, prompt, hint...)?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Topic selection"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.75,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim",
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 21.79237501695752,
+        "answer": "Simplified architecture of classical AutoTutor. [unit5_detailed_notes.pdf p.14] It asks challenging questions that require explanations, evaluates the semantic content of learner contributions, and then uses a set of pedagogically motivated dialogue moves such as pumps (“What else?”), prompts, hints, assertions, corrections and summaries. Simplified CIRCSIM-Tutor architecture. [unit5_detailed_notes.pdf p.12]"
+      },
+      {
+        "item_id": "h_4",
+        "question": "In the diagram of how ATLAS relates to the Andes physics tutor, which Andes component does the ATLAS dialogue module connect into?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            16
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Help System"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 23.483957978896797,
+        "answer": "ATLAS–Andes and the Andes Physics Tutor Andes is an intelligent tutor for classical physics problem solving. [unit5_detailed_notes.pdf p.15] ATLAS was developed as a natural-language enhancement for model-tracing tutors such as Andes, adding knowledge-construction dialogues intended to promote deeper conceptual understanding beyond procedural solution steps (VanLehn et al., 2005; Conceptual relationship between Andes problem solving and ATLAS natural-language dialogue."
+      },
+      {
+        "item_id": "h_5",
+        "question": "In NLP-based clinical decision support, what example output is given for the clinical information-extraction layer, and what should every extracted fact used in a recommendation ideally be traceable to?",
+        "expect": "answer",
+        "gold_modality": "multi",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": false,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            19
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            18
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            19
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "source note"
+        ],
+        "keys_missing": [
+          "metformin"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.75,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim",
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 20.575457951053977,
+        "answer": "Every extracted fact used in a recommendation should ideally be traceable to its source note, date and author or to a structured laboratory result. [unit5_detailed_notes.pdf p.20] General NLP-enabled clinical decision support architecture. [unit5_detailed_notes.pdf p.19] NLP can extract structured facts from text, retrieve supporting evidence, normalize concepts to clinical terminologies, summarize records and feed downstream reasoning modules. [unit5_detailed_notes.pdf p.18]"
+      },
+      {
+        "item_id": "h_6",
+        "question": "Which difficulty in sentiment analysis is illustrated by the sentence \"Apple beat Samsung on battery life\"?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            27
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Entity resolution"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.75,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim",
+          "unverified_number",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 23.017500003334135,
+        "answer": "Difficulties in Sentiment Analysis Sentiment is difficult because polarity is contextual, compositional and often implicit. [unit5_detailed_notes.pdf p.26] Aspect-based sentiment analysis is more fine-grained: it identifies an entity or aspect and predicts the sentiment directed toward it. Feature-Based Sentiment Analysis Feature-based sentiment analysis usually refers to identifying product/service features (aspects) and determining sentiment toward each feature. [unit5_detailed_notes.pdf p.28]"
+      },
+      {
+        "item_id": "h_13",
+        "question": "How many weights does the small sentiment classification layer put on top of BERT-base contain?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            4
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "1,538"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 21.017000020947307,
+        "answer": "Fine-tuning (most common) Take pre-trained BERT and put a small task-specific layer on top. [bert_explained.pdf p.6] The same pre-trained BERT can be used for many others, and only the small layer on top changes. [bert_explained.pdf p.8] It is not doing sentiment analysis, NER or any other task, because there is no task-specific layer on top. from transformers import AutoTokenizer, AutoModel tok = AutoTokenizer.from_pretrained(\"bert-base-uncased\") model = AutoModel.from_pretrained(\"bert-base-uncased\") out = model(**tok(\"The cat sat\", return_tensors=\"pt\")) print(out.last_hidden_state.shape) # (1, 5, 768): [CLS] the cat sat [SEP] What each line does [bert_explained.pdf p.9]"
+      },
+      {
+        "item_id": "h_14",
+        "question": "What does the special token that BERT always puts first in its input stand for, and what is its output vector used for?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": false,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Classification"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 20.99370799260214,
+        "answer": "Using BERT BERT outputs one vector per token. [bert_explained.pdf p.6] BERT gives two kinds of output: one vector per token (n × 768) and the [CLS] vector that summarises the whole input. [bert_explained.pdf p.8] A task needs either one answer for the whole input, so the [CLS] vector is used, or one answer per token, so all the token vectors are used."
+      },
+      {
+        "item_id": "h_15",
+        "question": "When BERT is used for a sentence-pair task such as entailment, what labels can come out for the pair?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            10
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            5
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "contradiction"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 21.59687498351559,
+        "answer": "The table below tells you, for each kind of task, which BERT output is fed into that small layer and what comes out. [bert_explained.pdf p.8] The same pre-trained BERT can be used for many others, and only the small layer on top changes. To compare two sentences, BERT must read them together, so comparing many sentences means running it on every pair. [bert_explained.pdf p.10]"
+      },
+      {
+        "item_id": "h_16",
+        "question": "Toward what kind of classes is Gini impurity said to be slightly biased during split selection?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "dominant"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 18.735666992142797,
+        "answer": "Properties: • Lower values indicate cleaner and more homogeneous nodes. • Nodes become pure when all samples belong to one class. • Slightly biased toward dominant classes during split selection. [gini_entropy_decision_tree.pdf p.2] Gini Impurity and Entropy are two measures used in decision trees to decide how to split data into branches. [gini_entropy_decision_tree.pdf p.1] Gini Impurity and Entropy in Decision Tree Decision Trees are classification models that split data into nodes based on feature values."
+      },
+      {
+        "item_id": "h_17",
+        "question": "In the weekend dataset used to build the decision tree, which weekend ended with the decision to stay in, and what was the weather that weekend?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            4
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "Rainy"
+        ],
+        "keys_missing": [
+          "W5"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 24.325833015609533,
+        "answer": "Question Given the dataset: Using Gini Index, construct the Decision Tree. [gini_entropy_decision_tree.pdf p.3] Gini Impurity and Entropy are two measures used in decision trees to decide how to split data into branches. [gini_entropy_decision_tree.pdf p.1] Weighted Average Formula (Gini Index in Decision Tree) Weighted Gini = ∑(∣Si∣ ∣S∣× Gini(Si)) i=1 Where: • S= Total dataset • Si= Subset after split (e.g., Sunny, Rainy, etc.) • ∣Si∣= Number of samples in subset • ∣S∣= Total number of samples • Gini(Si)= Gini index of subset Simple Form: = (n1 N× Gini1) + (n2 N× Gini2) + ⋯ [gini_entropy_decision_tree.pdf p.2]"
+      },
+      {
+        "item_id": "h_18",
+        "question": "In the leadership question bank, which trait is NOT a characteristic of an ethical leader?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "individuality"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 20.92737500788644,
+        "answer": "Which one is not the characteristics of an ethical leader? \u0013 Answer: b. [leadership_qa.pdf p.1] Leadership & Teamwork Complete Question Bank with Answers & Explanations Q1. ..................... leadership style is only effective when the leader is the best at what they do, when the task is tedious, unskilled, and routine, or when the project is short-term and high-risk. \u0013 Answer: b. Which of the following are not a generic leadership trait: \u0013 Answer: c. [leadership_qa.pdf p.4]"
+      },
+      {
+        "item_id": "h_19",
+        "question": "In de Bono's Six Thinking Hats, which pair of hat colours stands for divergent versus convergent thinking?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            5
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Green",
+          "Blue"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 18.050125043373555,
+        "answer": "White and black The three canonical pairs in de Bono's Six Thinking Hats are: White-Red (Head vs. [leadership_qa.pdf p.3] This is the core concept underlying de Bono's Six Thinking Hats framework. [leadership_qa.pdf p.4] Colour and its associations of each hat is very symbolic, you may think of them in pairs."
+      },
+      {
+        "item_id": "h_20",
+        "question": "In de Bono's metaphor of thinking as juggling with too many balls, which option is the odd one out?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Calculation"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 17.7154999691993,
+        "answer": "Thinking is like juggling with too many balls such as (select the odd one out): \u0013 Answer: b. [leadership_qa.pdf p.3] Select the odd one out: \u0013 Answer: b. This is the core concept underlying de Bono's Six Thinking Hats framework. [leadership_qa.pdf p.4]"
+      },
+      {
+        "item_id": "h_21",
+        "question": "How is the brevity penalty computed in the BLEU score used to evaluate generated text?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            33
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.667,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim",
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 19.58595897303894,
+        "answer": "Then a simplified sentence score is: Score(text) = Σ_w s(w) · m(w) · n(w) [unit5_detailed_notes.pdf p.28] The result, j⃝, shows that this does not work, with near-zero BLEU scores. [textless_s2st_paper.pdf p.8] We opted to not evaluate the en→mr direction due to poor Marathi ASR models that resulted in excessively noisy ASR-BLEU scores. [textless_s2st_paper.pdf p.6]"
+      },
+      {
+        "item_id": "h_22",
+        "question": "What are the stages in Tuckman's model of team development?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "text_rag",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "leadership_qa.pdf",
+            2
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            11
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search"
+        ],
+        "latency_ms": 17.85491604823619,
+        "answer": "A team leader spends considerable time balancing task completion, maintaining team cohesion, and addressing the personal development needs of individual members. [leadership_qa.pdf p.2] Equal attention to task, team, and individual needs This directly describes John Adair's Action-Centered Leadership (ACL) model — three overlapping circles of Task, Team, and Individual. (5) update the student model; [unit5_detailed_notes.pdf p.11]"
+      }
+    ]
+  },
+  "agentic": {
+    "config": "agentic",
+    "n": 16,
+    "answerable": 14,
+    "page_recall": 0.9285714285714286,
+    "modality_recall": 0.9285714285714286,
+    "route_accuracy": 0.35714285714285715,
+    "route_coverage": 0.6428571428571429,
+    "answer_accuracy": 0.2857142857142857,
+    "faithfulness": 0.9821428571428571,
+    "citation_validity": 1.0,
+    "refusal_accuracy": 0.0,
+    "mean_latency_ms": 25.3035210625967,
+    "mean_tool_calls": 2.5625,
+    "items": [
+      {
+        "item_id": "h_1",
+        "question": "Which influential framework do the notes name for representing rhetorical relations such as cause, contrast and elaboration when planning a document?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            6
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            7
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            7
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            6
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            33
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "Rhetorical Structure Theory"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 28.37945899227634,
+        "answer": "Rhetorical Structure Theory (RST) is one influential framework for representing such relations. [unit5_detailed_notes.pdf p.7] A useful plan groups propositions into coherent sections and specifies relations such as cause, contrast, elaboration, evidence, condition and consequence. Typical relations include elaboration, contrast, cause, evidence, condition, sequence and summary. [unit5_detailed_notes.pdf p.6]"
+      },
+      {
+        "item_id": "h_2",
+        "question": "Which kind of image-text relationship is it when alt text stands in for essential visual information for screen-reader users?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "vision_agent",
+        "page_hit": false,
+        "gold_modality_retrieved": false,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            25
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            4
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Substitutive"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 18.602625001221895,
+        "answer": "Accessibility requires equivalent textual descriptions for information conveyed visually, and interaction design must ensure that captions, references and reading order remain understandable on different devices. [unit5_detailed_notes.pdf p.3] Visual information should have textual alternatives; color should not be the only carrier of meaning; generated captions should identify what the learner or clinician is expected to notice; and interactive media should expose equivalent information to assistive technologies. [unit5_detailed_notes.pdf p.4] Three relationships between modalities are important."
+      },
+      {
+        "item_id": "h_3",
+        "question": "In the simplified architecture diagram of classical AutoTutor, which module feeds into the box listing the typical tutor moves (feedback, pump, prompt, hint...)?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            14
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "Topic selection"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 19.388708984479308,
+        "answer": "Simplified architecture of classical AutoTutor. [unit5_detailed_notes.pdf p.14] It asks challenging questions that require explanations, evaluates the semantic content of learner contributions, and then uses a set of pedagogically motivated dialogue moves such as pumps (“What else?”), prompts, hints, assertions, corrections and summaries. Simplified CIRCSIM-Tutor architecture. [unit5_detailed_notes.pdf p.12]"
+      },
+      {
+        "item_id": "h_4",
+        "question": "In the diagram of how ATLAS relates to the Andes physics tutor, which Andes component does the ATLAS dialogue module connect into?",
+        "expect": "answer",
+        "gold_modality": "figure",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            15
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            16
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "Help System"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 18.343042000196874,
+        "answer": "ATLAS–Andes and the Andes Physics Tutor Andes is an intelligent tutor for classical physics problem solving. [unit5_detailed_notes.pdf p.15] ATLAS was developed as a natural-language enhancement for model-tracing tutors such as Andes, adding knowledge-construction dialogues intended to promote deeper conceptual understanding beyond procedural solution steps (VanLehn et al., 2005; Conceptual relationship between Andes problem solving and ATLAS natural-language dialogue."
+      },
+      {
+        "item_id": "h_5",
+        "question": "In NLP-based clinical decision support, what example output is given for the clinical information-extraction layer, and what should every extracted fact used in a recommendation ideally be traceable to?",
+        "expect": "answer",
+        "gold_modality": "multi",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            20
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            19
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "source note"
+        ],
+        "keys_missing": [
+          "metformin"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 19.480249960906804,
+        "answer": "Every extracted fact used in a recommendation should ideally be traceable to its source note, date and author or to a structured laboratory result. [unit5_detailed_notes.pdf p.20] NLP-enabled clinical decision support with controlled generation and human review. 14.2 CDS as an information-to-action pipeline Clinical Decision Support uses patient-specific information and clinical knowledge to assist decision making. [unit5_detailed_notes.pdf p.19]"
+      },
+      {
+        "item_id": "h_6",
+        "question": "Which difficulty in sentiment analysis is illustrated by the sentence \"Apple beat Samsung on battery life\"?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            27
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            26
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "Entity resolution"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 24.02258402435109,
+        "answer": "Difficulties in Sentiment Analysis Sentiment is difficult because polarity is contextual, compositional and often implicit. [unit5_detailed_notes.pdf p.26] Aspect-based sentiment analysis is more fine-grained: it identifies an entity or aspect and predicts the sentiment directed toward it. Thus “The screen is excellent, but the battery is disappointing” contains positive sentiment toward screen and negative sentiment toward battery even though the overall document may be mixed."
+      },
+      {
+        "item_id": "h_13",
+        "question": "How many weights does the small sentiment classification layer put on top of BERT-base contain?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            6
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "1,538"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 26.792666991241276,
+        "answer": "Sentence classification (e.g. sentiment) -> What is fed to the small layer on top = 768. [bert_explained.pdf p.8] Fine-tuning (most common) Take pre-trained BERT and put a small task-specific layer on top. [bert_explained.pdf p.6]"
+      },
+      {
+        "item_id": "h_14",
+        "question": "What does the special token that BERT always puts first in its input stand for, and what is its output vector used for?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            4
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            1
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "Classification"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 24.41908302716911,
+        "answer": "BERT gives two kinds of output: one vector per token (n × 768) and the [CLS] vector that summarises the whole input. [bert_explained.pdf p.8] A task needs either one answer for the whole input, so the [CLS] vector is used, or one answer per token, so all the token vectors are used. Code: getting BERT's vector for every token"
+      },
+      {
+        "item_id": "h_15",
+        "question": "When BERT is used for a sentence-pair task such as entailment, what labels can come out for the pair?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "bert_explained.pdf",
+            8
+          ],
+          [
+            "bert_explained.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            10
+          ],
+          [
+            "bert_explained.pdf",
+            8
+          ]
+        ],
+        "route_exact": true,
+        "route_covers_gold": true,
+        "keys_found": [
+          "contradiction"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 23.576833016704768,
+        "answer": "Sentence-pair tasks (e.g. entailment) -> What comes out = One label for the pair: entailment, contradiction or neutral. [bert_explained.pdf p.8] The table below tells you, for each kind of task, which BERT output is fed into that small layer and what comes out."
+      },
+      {
+        "item_id": "h_16",
+        "question": "Toward what kind of classes is Gini impurity said to be slightly biased during split selection?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            9
+          ],
+          [
+            "bert_explained.pdf",
+            4
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            1
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [
+          "dominant"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 26.902750018052757,
+        "answer": "Column 'Kind' spans values [CLS]=Special, =, =, my dog is=Words, cute=, [SEP]=Special. [bert_explained.pdf p.4] Gini Impurity and Entropy are two measures used in decision trees to decide how to split data into branches. [gini_entropy_decision_tree.pdf p.1]"
+      },
+      {
+        "item_id": "h_17",
+        "question": "In the weekend dataset used to build the decision tree, which weekend ended with the decision to stay in, and what was the weather that weekend?",
+        "expect": "answer",
+        "gold_modality": "table",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            21
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            13
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            3
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            4
+          ],
+          [
+            "gini_entropy_decision_tree.pdf",
+            2
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [
+          "W5",
+          "Rainy"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search",
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 41.13345895893872,
+        "answer": "Column 'Weather' spans values W1=Sunny, W2=Sunny, W3=Windy, W4=Rainy, W5=Rainy, W6=Rainy. [gini_entropy_decision_tree.pdf p.3] Column 'Dataset' spans values S2U Encoder: Pretraining=Librispeech, S2U Encoder: k-means Clustering=Librispeech, MLS Shrutilipi, U2U Pretraining=Voxpopuli Europarl-small Europarl-mid, =Shrutilipi, U2U Finetuning (Toplines)=Europarl-ST CVSS Synth-EP-ST, =Synth-Shr-ST. [textless_s2st_paper.pdf p.13] Question Given the dataset: Using Gini Index, construct the Decision Tree."
+      },
+      {
+        "item_id": "h_18",
+        "question": "In the leadership question bank, which trait is NOT a characteristic of an ethical leader?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "vision_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            2
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            1
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [
+          "individuality"
+        ],
+        "keys_missing": [],
+        "correct": true,
+        "refused": false,
+        "behaved_as_expected": true,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 19.534667022526264,
+        "answer": "Which one is not the characteristics of an ethical leader? \u0013 Answer: b. [leadership_qa.pdf p.1] Which of the following are not a generic leadership trait: \u0013 Answer: c. [leadership_qa.pdf p.4] Ethical leaders foster a sense of community and collective well-being, not individuality."
+      },
+      {
+        "item_id": "h_19",
+        "question": "In de Bono's Six Thinking Hats, which pair of hat colours stands for divergent versus convergent thinking?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Green",
+          "Blue"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 0.75,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unsupported_claim"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 26.40112495282665,
+        "answer": "Column 'Source Utterance en→de (Europarl-ST)' spans values (1)=you can take initiatives, (2)=madam president i supported this, =report, =de→en (Europarl-ST), (3)=ich denke da sind wir auf dem, =richtigen weg. [textless_s2st_paper.pdf p.16] Difference in de VP between Ground Truth (8.44) and Ours (19.46) is 11.02. [textless_s2st_paper.pdf p.15] White and black The three canonical pairs in de Bono's Six Thinking Hats are: White-Red (Head vs. [leadership_qa.pdf p.3]"
+      },
+      {
+        "item_id": "h_20",
+        "question": "In de Bono's metaphor of thinking as juggling with too many balls, which option is the odd one out?",
+        "expect": "answer",
+        "gold_modality": "text",
+        "predicted_route": "table_agent",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "textless_s2st_paper.pdf",
+            16
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            15
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "leadership_qa.pdf",
+            4
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": false,
+        "keys_found": [],
+        "keys_missing": [
+          "Calculation"
+        ],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "pdf_search"
+        ],
+        "latency_ms": 26.26091701677069,
+        "answer": "Column 'Source Utterance en→de (Europarl-ST)' spans values (1)=you can take initiatives, (2)=madam president i supported this, =report, =de→en (Europarl-ST), (3)=ich denke da sind wir auf dem, =richtigen weg. [textless_s2st_paper.pdf p.16] Column 'de VP' spans values Ground Truth=8.44, (Lee et al., 2022a)=-, Ours=19.46. [textless_s2st_paper.pdf p.15] Thinking is like juggling with too many balls such as (select the odd one out): \u0013 Answer: b. [leadership_qa.pdf p.3]"
+      },
+      {
+        "item_id": "h_21",
+        "question": "How is the brevity penalty computed in the BLEU score used to evaluate generated text?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            25
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            7
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            6
+          ],
+          [
+            "textless_s2st_paper.pdf",
+            8
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            28
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 27.913458994589746,
+        "answer": "Then a simplified sentence score is: Score(text) = Σ_w s(w) · m(w) · n(w) [unit5_detailed_notes.pdf p.28] The result, j⃝, shows that this does not work, with near-zero BLEU scores. [textless_s2st_paper.pdf p.8] We opted to not evaluate the en→mr direction due to poor Marathi ASR models that resulted in excessively noisy ASR-BLEU scores. [textless_s2st_paper.pdf p.6]"
+      },
+      {
+        "item_id": "h_22",
+        "question": "What are the stages in Tuckman's model of team development?",
+        "expect": "refuse",
+        "gold_modality": "text",
+        "predicted_route": "multi_tool",
+        "page_hit": true,
+        "gold_modality_retrieved": true,
+        "evidence_pages": [
+          [
+            "unit5_detailed_notes.pdf",
+            21
+          ],
+          [
+            "bert_explained.pdf",
+            7
+          ],
+          [
+            "leadership_qa.pdf",
+            2
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            11
+          ],
+          [
+            "leadership_qa.pdf",
+            3
+          ],
+          [
+            "unit5_detailed_notes.pdf",
+            12
+          ]
+        ],
+        "route_exact": false,
+        "route_covers_gold": true,
+        "keys_found": [],
+        "keys_missing": [],
+        "correct": false,
+        "refused": false,
+        "behaved_as_expected": false,
+        "supported_ratio": 1.0,
+        "citation_validity": 1.0,
+        "guard_findings": [
+          "unverified_number"
+        ],
+        "injection_neutralised": 0,
+        "tool_calls": [
+          "pdf_search",
+          "table_extract",
+          "image_analyze",
+          "pdf_search"
+        ],
+        "latency_ms": 33.70470803929493,
+        "answer": "A team leader spends considerable time balancing task completion, maintaining team cohesion, and addressing the personal development needs of individual members. [leadership_qa.pdf p.2] Equal attention to task, team, and individual needs This directly describes John Adair's Action-Centered Leadership (ACL) model — three overlapping circles of Task, Team, and Individual. (5) update the student model; [unit5_detailed_notes.pdf p.11]"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "metric": "page recall",
+      "unified": "93%",
+      "agentic": "93%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "gold modality retrieved",
+      "unified": "93%",
+      "agentic": "93%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "answer accuracy",
+      "unified": "14%",
+      "agentic": "29%",
+      "delta": "+14 pp",
+      "better": "agentic"
+    },
+    {
+      "metric": "faithfulness",
+      "unified": "93%",
+      "agentic": "98%",
+      "delta": "+5 pp",
+      "better": "agentic"
+    },
+    {
+      "metric": "citation validity",
+      "unified": "100%",
+      "agentic": "100%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "refusal accuracy",
+      "unified": "0%",
+      "agentic": "0%",
+      "delta": "+0 pp",
+      "better": "tie"
+    },
+    {
+      "metric": "mean latency (ms)",
+      "unified": "29",
+      "agentic": "25",
+      "delta": "-3",
+      "better": "agentic"
+    },
+    {
+      "metric": "mean tool calls",
+      "unified": "1.0",
+      "agentic": "2.6",
+      "delta": "+1.6",
+      "better": "unified"
+    }
+  ],
+  "by_modality": [
+    {
+      "modality": "text",
+      "unified": "33% (2/6)",
+      "unified_recall": "100%",
+      "agentic": "33% (2/6)",
+      "agentic_recall": "100%"
+    },
+    {
+      "modality": "table",
+      "unified": "0% (0/5)",
+      "unified_recall": "80%",
+      "agentic": "40% (2/5)",
+      "agentic_recall": "80%"
+    },
+    {
+      "modality": "figure",
+      "unified": "0% (0/2)",
+      "unified_recall": "100%",
+      "agentic": "0% (0/2)",
+      "agentic_recall": "100%"
+    },
+    {
+      "modality": "multi",
+      "unified": "0% (0/1)",
+      "unified_recall": "100%",
+      "agentic": "0% (0/1)",
+      "agentic_recall": "100%"
+    }
+  ]
+}
