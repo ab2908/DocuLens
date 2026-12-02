@@ -26,7 +26,7 @@ All six layers of the architecture document are implemented and runnable.
 | Knowledge layer — chunking, embeddings, vector DB | working | [chunker.py](doculens/ingestion/chunker.py), [embedder.py](doculens/ingestion/embedder.py), [vector_store.py](doculens/retrieval/vector_store.py) |
 | Agent layer — LangGraph pipeline, query router, confidence escalation | working | [graph.py](doculens/agent/graph.py), [router.py](doculens/agent/router.py), [orchestrator.py](doculens/agent/orchestrator.py) |
 | Tool layer — the five MCP tools | working | [tools.py](doculens/mcp_layer/tools.py), [registry.py](doculens/mcp_layer/registry.py), [server.py](doculens/mcp_layer/server.py) |
-| Generation layer — LLM / VLM / extractive | working, see §4 | [llm.py](doculens/generation/llm.py) |
+| Generation layer — LLM / VLM / extractive | working, see section 4 | [llm.py](doculens/generation/llm.py) |
 | Safety layer — input and output guardrails | working | [input_guard.py](doculens/guardrails/input_guard.py), [output_guard.py](doculens/guardrails/output_guard.py) |
 | Evaluation — two-arm benchmark | working | [benchmark.py](doculens/evaluation/benchmark.py), [metrics.py](doculens/evaluation/metrics.py) |
 | Backend — FastAPI: ask, upload, documents, page images, benchmarks, MCP tools | working | [server.py](doculens/api/server.py), [service.py](doculens/api/service.py) |
@@ -37,7 +37,7 @@ All six layers of the architecture document are implemented and runnable.
 ## 2. Running it
 
 The prototype runs with no API key. The first run downloads the ~90 MB
-embedding model; after that it runs offline. Every number in §5 was produced
+embedding model; after that it runs offline. Every number in section 5 was produced
 this way.
 
 Needs Python 3.10–3.12 (macOS ships 3.9, which is too old). With `uv`:
@@ -233,7 +233,7 @@ Every question gets the same full search the unified baseline runs; the route
 only decides which specialist readings to add on top — a table read, a figure
 read, or both. The Phase 1 design (`replace`) swapped the search for the
 specialist plus a 2–3 chunk text search, and on real documents that narrowing
-is what lost answers (§5). With additive specialists a wrong route costs a tool
+is what lost answers (section 5). With additive specialists a wrong route costs a tool
 call, never a page.
 
 ### Tool layer
@@ -345,7 +345,7 @@ the model would make every number downstream misleading.
 
 ## 5. Evaluation: does the agentic router actually help?
 
-This is the open question in §8 of the proposal: is one shared multimodal
+This is the open question in section 8 of the proposal: is one shared multimodal
 retrieval pipeline enough, or do separate retrievers behind a router do better?
 
 Two arms over the same corpus, same embeddings, same generator, same guardrails.
@@ -550,7 +550,7 @@ match a query.
 ### Making specialists additive, and checking it on unseen data
 
 The fix the first run points to is to stop narrowing: run the unified search on
-every question and let the router add specialist readings on top (§3, Agent
+every question and let the router add specialist readings on top (section 3, Agent
 layer). That change was designed by looking at the design set, so its score
 there flatters it; the held-out and unseen sets were written before it was run.
 
